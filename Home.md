@@ -1,6 +1,4 @@
 Welcome to the Muhammad-Rehan--01-131152-023 wiki!
-
-Welcome to the Muhammad-Rehan--01-131152-023 wiki!
 <h1>Twitter Trends Spy</h1><br>
 <p><h3>
 i.   Software Name</h3> Twitter Trends Spy
